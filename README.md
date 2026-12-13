@@ -162,5 +162,27 @@ ai-lead-qualification-system/
 - Improve lead scoring using historical conversion data.
 
 ---
+## Project Screenshots
 
+### Workflow Overview
+![Workflow Overview](screenshots/workflow-overview.png)
+
+### AI Lead Qualification
+![AI Qualification](screenshots/ai-qualification.png)
+
+### AI Scoring Rules
+![AI Scoring Rules](screenshots/ai-scoring-rules.png)
+
+### High Priority Email
+![High Priority Email](screenshots/high-priority-email.png)
+
+### Medium Priority Email
+![Medium Priority Email](screenshots/medium-priority-email.png)
+
+### Qualified Leads Dashboard
+![Qualified Leads](screenshots/qualified-leads.png)
+
+## Workflow Documentation
+
+For a detailed explanation of every node, configuration, and workflow decision, see [Workflow Documentation](docs/workflow.md).
 **Built as a practical AI automation project to demonstrate how generative AI and workflow automation can improve business lead management and sales operations.**
